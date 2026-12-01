@@ -20,6 +20,7 @@ import (
 	"github.com/libdns/cloudflare"
 	"github.com/libdns/hetzner/v2"
 	"github.com/libdns/libdns"
+	"github.com/libdns/porkbun"
 	"github.com/libdns/powerdns"
 	"github.com/libdns/rfc2136"
 	"github.com/stretchr/testify/assert"
@@ -197,6 +198,12 @@ func TestNewProvider(t *testing.T) {
 			provider: "hetzner",
 			settings: map[string]any{"api_token": "file:" + secret},
 			want:     &hetzner.Provider{APIToken: "from-file"},
+		},
+		{
+			name:     "porkbun",
+			provider: "porkbun",
+			settings: map[string]any{"api_key": "key", "api_secret_key": "file:" + secret},
+			want:     &porkbun.Provider{APIKey: "key", APISecretKey: "from-file"},
 		},
 		{
 			name:     "powerdns",
