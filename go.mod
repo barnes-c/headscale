@@ -281,3 +281,5 @@ tool (
 	tailscale.com/cmd/viewer
 	tailscale.com/tstest/mts
 )
+
+replace github.com/libdns/porkbun => github.com/solosuper/porkbun v0.0.0-20261126215920-b139f06ac58a
