@@ -34,6 +34,7 @@ require (
 	github.com/libdns/cloudflare v0.2.2
 	github.com/libdns/hetzner/v2 v2.0.1
 	github.com/libdns/libdns v1.1.1
+	github.com/libdns/porkbun v1.1.0
 	github.com/libdns/powerdns v0.1.4
 	github.com/libdns/rfc2136 v1.0.1
 	github.com/mholt/acmez/v3 v3.1.7
@@ -280,3 +281,5 @@ tool (
 	tailscale.com/cmd/viewer
 	tailscale.com/tstest/mts
 )
+
+replace github.com/libdns/porkbun => github.com/solosuper/porkbun v0.0.0-20261126215920-b139f06ac58a
